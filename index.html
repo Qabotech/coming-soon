@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Coming Soon</title>
+    <title>Coming Soon - Shamdar Real Estate</title>
     <style>
         * {
             margin: 0;
@@ -38,6 +38,22 @@
                 opacity: 1;
                 transform: translateY(0);
             }
+        }
+
+        .brand {
+            font-size: 3rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+            letter-spacing: 1px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+
+        .brand-arabic {
+            font-size: 2.5rem;
+            font-weight: 600;
+            margin-bottom: 2rem;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+            direction: rtl;
         }
 
         h1 {
@@ -75,6 +91,14 @@
 
         /* Responsive Design */
         @media (max-width: 768px) {
+            .brand {
+                font-size: 2.2rem;
+            }
+
+            .brand-arabic {
+                font-size: 2rem;
+            }
+
             h1 {
                 font-size: 3rem;
                 letter-spacing: 1px;
@@ -90,6 +114,15 @@
         }
 
         @media (max-width: 480px) {
+            .brand {
+                font-size: 1.8rem;
+            }
+
+            .brand-arabic {
+                font-size: 1.6rem;
+                margin-bottom: 1.5rem;
+            }
+
             h1 {
                 font-size: 2.5rem;
             }
@@ -126,6 +159,8 @@
 </head>
 <body>
     <main class="container">
+        <div class="brand">Shamdar Real Estate</div>
+        <div class="brand-arabic">شام دار للعقارات</div>
         <h1>Coming Soon</h1>
         <p class="tagline">Something amazing is on its way</p>
         <div class="divider"></div>
